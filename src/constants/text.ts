@@ -1,4 +1,3 @@
-import { finished } from "stream";
 import images from "./images";
 const name = "Emanuel Mateus";
 const description = "I’m a software engineer with a strong focus on building scalable, maintainable systems that deliver real-world value. I specialize in designing solutions that are both technically sound and user-centric. My work has supported products used by millions of users, and I take pride in writing clean, reliable code that holds up at scale. I approach engineering with ownership and a commitment to continuous improvement, always aiming to solve hard problems and drive meaningful impact.";
@@ -9,10 +8,25 @@ const skillsOneLiner = "My <span>Skills</span>";
 
 const work = [
     {
+        company: "Billdr",
+        title: "Full Stack Software Engineer",
+        start: "October 2025",
+        end: "Present",
+        responsibilities: [
+            "Designed and built the React Native mobile app from the ground up for admins and field workers, with real-time updates over server-sent events, push notifications, a full photo editor for annotating site photos (drawing, shapes, arrows, text and cropping), and OCR for expense receipts.",
+            "Built the construction scheduling suite in Django and React (Gantt chart, dependencies, critical path), now running 7,800+ schedules; virtualized rendering cut editor load on large schedules from 4.5 s to 0.25 s.",
+            "Re-architected the QuickBooks Online integration for 340+ companies as an event-driven, two-way sync engine at the project level, with idempotent webhook processing, conflict resolution and an extensible mapping layer for new record types.",
+            "Owned authentication and access control across the REST API, web and mobile apps: JWT-based accounts, plus admin and field-worker roles that limit field workers to their assigned projects and scope every write to the company's own data.",
+            "Built Billdr's MCP server so users can work with their projects, quotes, invoices and schedules from Claude, with OAuth 2.0 sign-in.",
+            "Built the Zapier app on a public OpenAPI schema (project, client, quote and invoice triggers and actions) and integrated Firecrawl and Statsig analytics."
+        ],
+        image: images.mobile
+    },
+    {
         company: "John Hancock",
         title: "Full Stack Software Engineer",
         start: "March 2023",
-        end: "Present",
+        end: "October 2025",
         responsibilities: [
             "Built a Time-based One-Time Password (TOTP) system using Node.js and React, enhancing authentication across login, registration, and account workflows and improving platform security.",
             "Developed scalable onboarding flows using React, .NET, Node.js, and SQL, enabling faster user registration for a new product line.",
@@ -149,6 +163,8 @@ const projects = [
 const skills = [
     { name: "Python", img: images.python },
     { name: "React", img: images.react },
+    { name: "TypeScript", img: images.typescript },
+    { name: "React Native", img: images.mobile },
     { name: "Node.js", img: images.node },
     { name: "C#", img: images.csharp },
     { name: "Ansible", img: images.ansible },
