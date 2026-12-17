@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import { AiFillGithub } from 'react-icons/ai';
 
@@ -7,7 +7,7 @@ import './Projects.scss';
 import text from '../../constants/text';
 
 const Projects = () => {
-    const [animateCard, setAnimateCard] = useState({ y: 0, opacity: 1 });
+    const animateCard = { y: 0, opacity: 1 };
     return (
         <div id="projects" className="app__projects-section">
             <h2 className="head-text"><div dangerouslySetInnerHTML={{ __html: text.projectsOneLiner }} /></h2>

@@ -1,5 +1,4 @@
 import React, {useState} from 'react'
-import {AiFillEye, AiFillGithub} from 'react-icons/ai';
 import { motion } from 'framer-motion';
 
 import text from '../../constants/text';
@@ -8,7 +7,7 @@ import './Work.scss';
 
 const Work = () => {
     const [activeFilter, setActiveFilter] = useState(0);
-    const [animateCard, setAnimateCard] = useState({y: 0, opacity: 1});
+    const animateCard = {y: 0, opacity: 1};
 
     const handleWorkFilter = (job: any, index: number) => {
         setActiveFilter(index);

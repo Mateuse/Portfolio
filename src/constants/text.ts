@@ -1,7 +1,7 @@
 import images from "./images";
 const name = "Emanuel Mateus";
-const description = "I’m a senior software engineer with a strong focus on building scalable, maintainable systems that deliver real-world value. I specialize in designing solutions that are both technically sound and user-centric. My work has supported products used by millions of users, and I take pride in writing clean, reliable code that holds up at scale. I approach engineering with ownership and a commitment to continuous improvement, always aiming to solve hard problems and drive meaningful impact.";
-const aboutOneLiner = "I am a <span>Passionate Developer</span><br/>creating <span>Innovative Solutions</span>";
+const description = "I’m a senior full stack software engineer in Montreal. I build products end to end, from Django and Node.js APIs to React web apps and React Native mobile apps, and I care most about the parts that have to hold up: authentication, integrations and data that stays in sync. Across CBC, Microsoft, John Hancock and now Billdr, my work has supported products used by millions of people.";
+const aboutOneLiner = "I build <span>Products</span><br/>from <span>API to App</span>";
 const workOneLiner = "My <span>Experience</span>";
 const projectsOneLiner = "My <span>Projects</span>";
 const skillsOneLiner = "My <span>Skills</span>";
@@ -63,39 +63,6 @@ const work = [
             "Implemented media transcoding pipelines using FFmpeg and Python, ensuring compatibility of video and audio content across multiple platforms."
         ],
         image: images.cbcLogo
-    },
-    {
-        company: "CBC",
-        title: "DevOps Intern",
-        start: "April 2018",
-        end: "September 2018",
-        responsibilities: [
-            "Deploy and configure embrionix devices automatically using Python, Jenkins, and Netbox",
-            "Modify audio devices in batches using Jenkins, Ansible, and Python"
-        ],
-        image: images.cbcLogo
-    },
-    {
-        company: "CBC",
-        title: "Fullstack Developer Intern",
-        start: "April 2017",
-        end: "September 2017",
-        responsibilities: [
-            "Build an internal web application that monitors the status of internal workflows using Angular and Flask",
-            "Refactor microservices to process media files using Python"
-        ],
-        image: images.cbcLogo
-    },
-    {
-        company: "Rogers",
-        title: "Software Developer Intern",
-        start: "September 2016",
-        end: "December 2016",
-        responsibilities: [
-            "Built an internal file sharing and rewards program app using PHP, JavaScript, and HTML",
-            "Use Python to automate debugging tasks for technicians"
-        ],
-        image: images.rogersLogo
     }
 ]
 
@@ -116,21 +83,6 @@ const projects = [
         finished: true
     },
     {
-        name: "ShareMe",
-        description: "Photo sharing application allowing users to add, comment, save, and view photos",
-        technologies: ["React", "SanityCMS"],
-        github: "https://github.com/Mateuse/share_me",
-        finished: true
-    },
-    {
-        name: "Workout",
-        description: "A workout related application allowing users to create and modify a workout plan",
-        technologies: ["React", "Firebase"],
-        github: "https://github.com/Mateuse/workout",
-        website: "https://mateuse.github.io/workout/",
-        finished: false
-    },
-    {
         name: "Fantasy Hockey",
         description: "A fantasy hockey application allowing users to manage their fantasy hockey league",
         technologies: ["Angular", "NestJS", "MongoDB"],
@@ -138,50 +90,33 @@ const projects = [
         finished: true
     },
     {
-        name: "Quality Doc",
-        description: "Version control and collaboration for documents within a team or project",
-        technologies: [".Net", "Angular", "SQL"],
-        github: "https://github.com/joeyfallu/QualityDoc",
-        finished: true
-    },
-    {
-        name: "Crypto Watch",
-        description: "A crypto portfolio allowing users to monitor their crypto portfolio in real time",
-        technologies: ["React", "Flask", "MongoDB"],
-        github: "https://github.com/Mateuse/CryptoWatch",
-        finished: true
-    },
-    {
-        name: "Personal Website",
-        description: "My Personal Portfolio built to showcase my work in a more interesting way than a resume :)",
-        technologies: ["React", "SCSS"],
-        github: "https://github.com/Mateuse/Portfolio/tree/code",
+        name: "ShareMe",
+        description: "Photo sharing application allowing users to add, comment, save, and view photos",
+        technologies: ["React", "SanityCMS"],
+        github: "https://github.com/Mateuse/share_me",
         finished: true
     }
 ]
 
 const skills = [
-    { name: "Python", img: images.python },
-    { name: "React", img: images.react },
     { name: "TypeScript", img: images.typescript },
+    { name: "React", img: images.react },
     { name: "React Native", img: images.mobile },
+    { name: "Python", img: images.python },
+    { name: "Django", img: images.django },
     { name: "Node.js", img: images.node },
     { name: "C#", img: images.csharp },
-    { name: "Ansible", img: images.ansible },
-    { name: "Angular", img: images.angular },
     { name: "Golang", img: images.go },
-    { name: "HTML", img: images.html },
-    { name: "CSS", img: images.css },
-    { name: "Jenkins", img: images.jenkins },
-    { name: "MongoDB", img: images.mongodb },
     { name: "SQL", img: images.sql },
+    { name: "MongoDB", img: images.mongodb },
     { name: "Celery", img: images.celery },
     { name: "RabbitMQ", img: images.rabbitmq },
+    { name: "Angular", img: images.angular },
     { name: "Git", img: images.git }
 ]
 
 const newOpportunities = "I am currently open to new opportunities and am excited to bring my skills and experience to a new role. If you have an opportunity that you think would be a good fit, please don't hesitate to contact me. I would love to hear from you and discuss how I can contribute to your team.";
-const notLooking = "Although I'm not currently looking for any new opportunities, I am always open to have a chat. Whether you have a question or just want to say hi, I'll try my best to get back to you!";
+const notLooking = "I’m always happy to chat about engineering, products or an interesting problem. Whether you have a question or just want to say hi, send me a message and I’ll get back to you.";
 
 export default {
     name,

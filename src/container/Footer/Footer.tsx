@@ -4,7 +4,7 @@ import './Footer.scss';
 import text from '../../constants/text';
 
 const Footer = () => {
-    const looking = true;
+    const looking = false;
     return (
         <div id="contact">
             <h2 className="head-text">Get In Touch</h2>

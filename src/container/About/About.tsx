@@ -7,10 +7,10 @@ import images from '../../constants/images';
 import text from '../../constants/text';
 
 const abouts = [
-    {title: 'Frontend', description: "I love creating responsive and dynamic interfaces", imgUrl: images.frontend},
-    {title: 'Backend', description: "I excel at creating scalable backend solutions", imgUrl: images.backend},
-    {title: 'Scripting', description: "I specialize in crafting efficient scripts", imgUrl: images.scripting},
-    {title: 'DevOps', description: "I am skilled in automating development workflows", imgUrl: images.devops}
+    {title: 'Product Engineering', description: "I own features end to end, from the data model and API to the screens people use every day", imgUrl: images.frontend},
+    {title: 'Mobile', description: "I build React Native apps with real-time updates, push notifications and rich photo tools", imgUrl: images.mobile},
+    {title: 'Integrations & APIs', description: "I design integrations that stay reliable: idempotent webhooks, two-way sync, public APIs and MCP servers", imgUrl: images.api},
+    {title: 'Auth & Security', description: "I build sign-in and permissions that keep every customer's data where it belongs, from TOTP and LDAP to role-based access", imgUrl: images.backend}
 ]
 
 const About = () => {
