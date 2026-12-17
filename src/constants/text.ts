@@ -1,7 +1,7 @@
 import images from "./images";
 const name = "Emanuel Mateus";
 const description = "Senior software engineer with seven years building and scaling production systems, from distributed services to cross-platform mobile. I own critical systems end to end, from security and data integrity to the integrations businesses run on, and I do my best work where product, platform and reliability meet.";
-const aboutOneLiner = "Reliable systems,<br/><span>end to end</span>";
+const aboutOneLiner = "Areas of <span>Expertise</span>";
 const workOneLiner = "My <span>Experience</span>";
 const projectsOneLiner = "My <span>Projects</span>";
 const skillsOneLiner = "My <span>Skills</span>";

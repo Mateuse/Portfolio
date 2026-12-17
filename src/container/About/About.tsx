@@ -7,10 +7,10 @@ import images from '../../constants/images';
 import text from '../../constants/text';
 
 const abouts = [
-    {title: 'Product Engineering', description: "I own features end to end, from the data model and API to the screens people use every day", imgUrl: images.frontend},
-    {title: 'Mobile', description: "I build React Native apps with real-time updates, push notifications and rich photo tools", imgUrl: images.mobile},
-    {title: 'Integrations & APIs', description: "I design integrations that stay reliable: idempotent webhooks, two-way sync, public APIs and MCP servers", imgUrl: images.api},
-    {title: 'Auth & Security', description: "I build sign-in and permissions that keep every customer's data where it belongs, from TOTP and LDAP to role-based access", imgUrl: images.backend}
+    {title: 'Product Engineering', description: "Delivering products end to end, from data modeling and API design to the client, with the long-term maintainability of the codebase in mind.", imgUrl: images.frontend},
+    {title: 'Mobile', description: "Cross-platform applications in React Native, engineered for performance, real-time data and a consistent experience across iOS and Android.", imgUrl: images.mobile},
+    {title: 'Integrations & APIs', description: "Robust APIs and integration layers, designed and built for reliability, data consistency and scale.", imgUrl: images.api},
+    {title: 'Authentication & Security', description: "Authentication, authorization and data isolation designed to keep customer data secure and access predictable as the product grows.", imgUrl: images.backend}
 ]
 
 const About = () => {
