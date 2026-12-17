@@ -42,7 +42,7 @@ const Header = () => {
             whileInView={scaleVariants.whileInView}
             className="app__header-circles"
         >
-            {[images.typescript, images.react, images.django].map((circle, index) => (
+            {[images.billdr, images.react, images.python].map((circle, index) => (
                 <div className="circle-cmp app_flex" key={`cicrle-${index}`}>
                     <img src={circle} alt="circle" />
                 </div>

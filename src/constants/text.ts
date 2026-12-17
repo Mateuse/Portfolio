@@ -20,7 +20,7 @@ const work = [
             "Built Billdr's MCP server so users can work with their projects, quotes, invoices and schedules from Claude, with OAuth 2.0 sign-in.",
             "Built the Zapier app on a public OpenAPI schema (project, client, quote and invoice triggers and actions) and integrated Firecrawl and Statsig analytics."
         ],
-        image: images.mobile
+        image: images.billdr
     },
     {
         company: "John Hancock",
