@@ -57,12 +57,45 @@ const work = [
         start: "April 2019",
         end: "March 2022",
         responsibilities: [
+            "Joined full time in 2019 after two internships with the team.",
             "Built scalable microservices in Python using RabbitMQ and Celery to process thousands of media files daily, automating core media workflows.",
             "Developed an internal monitoring dashboard using Angular, Flask, and MongoDB to enable real-time tracking of media pipeline health, reducing response time to failures.",
             "Automated the deployment of broadcasting systems using Ansible, Jenkins, and Python, streamlining releases and reducing configuration errors.",
             "Implemented media transcoding pipelines using FFmpeg and Python, ensuring compatibility of video and audio content across multiple platforms."
         ],
         image: images.cbcLogo
+    },
+    {
+        company: "CBC",
+        title: "DevOps Intern",
+        start: "April 2018",
+        end: "September 2018",
+        responsibilities: [
+            "Automated the deployment and configuration of broadcast network devices with Python, Jenkins and NetBox.",
+            "Built Ansible and Jenkins jobs to reconfigure audio equipment in bulk, replacing manual device-by-device changes."
+        ],
+        image: images.cbcLogo
+    },
+    {
+        company: "CBC",
+        title: "Full Stack Developer Intern",
+        start: "April 2017",
+        end: "September 2017",
+        responsibilities: [
+            "Built an internal Angular and Flask application to monitor the status of media workflows.",
+            "Refactored the Python microservices that process media files."
+        ],
+        image: images.cbcLogo
+    },
+    {
+        company: "Rogers",
+        title: "Software Developer Intern",
+        start: "September 2016",
+        end: "December 2016",
+        responsibilities: [
+            "Built an internal file-sharing and employee rewards application in PHP and JavaScript.",
+            "Automated recurring debugging tasks for technicians with Python."
+        ]
     }
 ]
 
