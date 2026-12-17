@@ -1,7 +1,7 @@
 import images from "./images";
 const name = "Emanuel Mateus";
-const description = "I’m a senior full stack software engineer in Montreal. I build products end to end, from Django and Node.js APIs to React web apps and React Native mobile apps, and I care most about the parts that have to hold up: authentication, integrations and data that stays in sync. Across CBC, Microsoft, John Hancock and now Billdr, my work has supported products used by millions of people.";
-const aboutOneLiner = "I build <span>Products</span><br/>from <span>API to App</span>";
+const description = "Senior software engineer with seven years building and scaling production systems, from distributed services to cross-platform mobile. I own critical systems end to end, from security and data integrity to the integrations businesses run on, and I do my best work where product, platform and reliability meet.";
+const aboutOneLiner = "Reliable systems,<br/><span>end to end</span>";
 const workOneLiner = "My <span>Experience</span>";
 const projectsOneLiner = "My <span>Projects</span>";
 const skillsOneLiner = "My <span>Skills</span>";
