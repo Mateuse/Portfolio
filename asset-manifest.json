@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.aab46f43.css",
-    "main.js": "/static/js/main.e54ee22e.js",
+    "main.js": "/static/js/main.cee7329e.js",
     "static/media/shareme.png": "/static/media/shareme.81e8a4e5b8a1ea79c139.png",
     "static/media/samplePerson.png": "/static/media/samplePerson.ee489764521abe34026b.png",
     "static/media/jenkins.png": "/static/media/jenkins.bac6ddc1dc1e387ae9ac.png",
@@ -42,6 +42,6 @@
   },
   "entrypoints": [
     "static/css/main.aab46f43.css",
-    "static/js/main.e54ee22e.js"
+    "static/js/main.cee7329e.js"
   ]
 }
