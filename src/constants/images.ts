@@ -1,3 +1,4 @@
+import aws from '../assets/aws.svg';
 import billdr from '../assets/billdr.svg';
 import angular from '../assets/angular.png';
 import api from '../assets/api.png';
@@ -22,6 +23,7 @@ import sql from '../assets/sql.png';
 import typescript from '../assets/typescript.png';
 
 export default {
+  aws,
   billdr,
   angular,
   api,
