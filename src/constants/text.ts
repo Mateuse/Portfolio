@@ -13,11 +13,12 @@ const work = [
         start: "October 2025",
         end: "Present",
         responsibilities: [
-            "Designed and built the React Native mobile app from the ground up for admins and field workers, with real-time updates over server-sent events, push notifications, a full photo editor for annotating site photos (drawing, shapes, arrows, text and cropping), and OCR for expense receipts.",
-            "Built the construction scheduling suite in Django and React (Gantt chart, dependencies, critical path), now running 7,800+ schedules; virtualized rendering cut editor load on large schedules from 4.5 s to 0.25 s.",
-            "Re-architected the QuickBooks Online integration for 340+ companies as an event-driven, two-way sync engine at the project level, with idempotent webhook processing, conflict resolution and an extensible mapping layer for new record types.",
-            "Owned authentication and access control across the REST API, web and mobile apps: JWT-based accounts, plus admin and field-worker roles that limit field workers to their assigned projects and scope every write to the company's own data.",
+            "Initiated and carried out a full redesign of the QuickBooks Online integration for 340+ companies after identifying recurring sync errors in the original implementation; the event-driven, two-way engine uses idempotent webhook processing and conflict resolution to keep both systems in sync without data loss.",
+            "Built the construction scheduling suite in Django and React (Gantt chart, dependencies, critical path), now running 7,800+ schedules; identified its performance as a product priority and introduced virtualized rendering, cutting editor load on large schedules from 4.5 s to 0.25 s.",
+            "Owned authentication and access control across the REST API, web and mobile apps: JWT-based accounts, with role permissions scoped to assigned projects and company data.",
             "Built Billdr's MCP server so users can work with their projects, quotes, invoices and schedules from Claude, with OAuth 2.0 sign-in.",
+            "Developed core features of the React Native mobile app for admins and field workers: real-time updates over server-sent events, push notifications, a photo editor for annotating site photos, and OCR for expense receipts.",
+            "Reduced CI run time from 20 minutes to 5 by eliminating unnecessary fixture reloads and caching shared test data; contributed to production logging and monitoring in Sentry and Logfire.",
             "Built the Zapier app on a public OpenAPI schema (project, client, quote and invoice triggers and actions) and integrated Firecrawl and Statsig analytics."
         ],
         image: images.billdr
@@ -28,11 +29,10 @@ const work = [
         start: "March 2023",
         end: "October 2025",
         responsibilities: [
-            "Built a Time-based One-Time Password (TOTP) system using Node.js and React, enhancing authentication across login, registration, and account workflows and improving platform security.",
-            "Developed scalable onboarding flows using React, .NET, Node.js, and SQL, enabling faster user registration for a new product line.",
-            "Engineered a Node.js middleware integrating with LDAP/Active Directory to streamline user identity verification, improving reliability in enterprise authentication processes.",
-            "Mentored junior engineers through code reviews and technical design feedback, increasing overall team velocity and technical depth.",
-            "Rolled out a homegrown feature flag system using application settings in Node.js and React applications, reducing deployment risk and enabling controlled rollouts and A/B tests, decreasing time-to-release by 10%."
+            "Designed and built a complete TOTP multi-factor authentication system, from the API to the login flows, using React and Node.js, and migrated all users off email-based codes.",
+            "Built a feature-flag system and control portal from scratch for all internal applications, decoupling deployment from full test review and enabling per-feature testing in staging; cut time to production by 10%.",
+            "Engineered an API middleware connecting LDAP to in-house applications, giving them one shared, secure way to access directory data.",
+            "Led interns and junior developers, mentoring them on engineering practices and problem-solving."
         ],
         image: images.manulife
     },
@@ -42,12 +42,9 @@ const work = [
         start: "March 2022",
         end: "February 2023",
         responsibilities: [
-            "Built a personalized Follow Topic feature using React and .NET, increasing user engagement on MSN by 27%.",
-            "Developed and deployed the Topics for You page using .NET and React, delivering a tailored content experience and driving a 2.4% increase in topic-specific ad revenue.",
-            "Extended .NET APIs to support new MSN content features, enabling faster delivery of editorial updates.",
-            "Created interactive news carousels in React for category-specific content, enhancing content discoverability and visual appeal.",
-            "Served on the Livesite Excellence Crew, producing training material and diagnostic queries that reduced incident resolution time and improved operational response."
-
+            "Implemented a follow-topic system in React and .NET, increasing engagement on selected topics by up to 27%.",
+            "Created a ‘Topics for You’ page, displaying a custom feed based on user preferences, increasing ad revenue for topics pages by 2.4%.",
+            "Created news carousels for relevant categories on MSN news using React and .NET."
         ],
         image: images.microsoftLogo
     },
@@ -58,10 +55,10 @@ const work = [
         end: "March 2022",
         responsibilities: [
             "Joined full time in 2019 after two internships with the team.",
-            "Built scalable microservices in Python using RabbitMQ and Celery to process thousands of media files daily, automating core media workflows.",
-            "Developed an internal monitoring dashboard using Angular, Flask, and MongoDB to enable real-time tracking of media pipeline health, reducing response time to failures.",
-            "Automated the deployment of broadcasting systems using Ansible, Jenkins, and Python, streamlining releases and reducing configuration errors.",
-            "Implemented media transcoding pipelines using FFmpeg and Python, ensuring compatibility of video and audio content across multiple platforms."
+            "Implemented microservices to process high-volume media files (10K+ daily) using Python, RabbitMQ, and Celery.",
+            "Built and maintained an internal monitoring tool for media pipelines using Flask, Angular, and MongoDB.",
+            "Integrated continuous deployment for thousands of broadcasting devices using Ansible, Python, and Jenkins.",
+            "Created Python workflows that modify and distribute large-scale media content to internal applications."
         ],
         image: images.cbcLogo
     },
