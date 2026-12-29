@@ -29,10 +29,11 @@ const work = [
         start: "March 2023",
         end: "October 2025",
         responsibilities: [
-            "Designed and built a complete TOTP multi-factor authentication system, from the API to the login flows, using React and Node.js, and migrated all users off email-based codes.",
-            "Built a feature-flag system and control portal from scratch for all internal applications, decoupling deployment from full test review and enabling per-feature testing in staging; cut time to production by 10%.",
-            "Engineered an API middleware connecting LDAP to in-house applications, giving them one shared, secure way to access directory data.",
-            "Led interns and junior developers, mentoring them on engineering practices and problem-solving."
+            "Designed and built a complete TOTP multi-factor authentication system single-handedly, from the API to the login, registration and account-management flows, in React and Node.js. Migrated every user off email-based codes, strengthening account security and compliance.",
+            "Built a feature-flag system and its control portal from scratch for all internal applications. Flags were defined through environment configuration and switched on or off per environment from the portal, so features shipped safely behind a flag without waiting for a full test review, and each feature could be tested on its own in staging. The system also supported controlled rollouts and A/B tests, and cut time to production by 10%.",
+            "Engineered a Node.js middleware layer between LDAP / Active Directory and the company’s in-house applications, giving them one shared, secure way to verify identity and access directory data.",
+            "Developed scalable onboarding flows for a new product line with React, .NET, Node.js and SQL, enabling faster user registration.",
+            "Mentored interns and junior developers through code reviews and technical design feedback, reinforcing sound engineering practices and problem-solving."
         ],
         image: images.manulife
     },
@@ -42,9 +43,10 @@ const work = [
         start: "March 2022",
         end: "February 2023",
         responsibilities: [
-            "Implemented a follow-topic system in React and .NET, increasing engagement on selected topics by up to 27%.",
-            "Created a ‘Topics for You’ page, displaying a custom feed based on user preferences, increasing ad revenue for topics pages by 2.4%.",
-            "Created news carousels for relevant categories on MSN news using React and .NET."
+            "Built the follow-topic system for MSN in React and .NET, letting readers follow the subjects they care about; engagement on followed topics rose by up to 27%.",
+            "Designed and shipped the ‘Topics for You’ page, a personalized feed built from each reader’s preferences. Sharper content targeting lifted ad revenue on topic pages by 2.4%.",
+            "Extended MSN’s .NET APIs to support new content features, allowing editorial improvements to reach readers faster.",
+            "Built React and .NET news carousels that present dynamic categories across MSN News."
         ],
         image: images.microsoftLogo
     },
