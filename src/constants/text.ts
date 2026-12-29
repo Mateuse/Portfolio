@@ -44,7 +44,7 @@ const work = [
         end: "February 2023",
         responsibilities: [
             "Built the follow-topic system for MSN in React and .NET, letting readers follow the subjects they care about; engagement on followed topics rose by up to 27%.",
-            "Designed and shipped the ‘Topics for You’ page, a personalized feed built from each reader’s preferences. Sharper content targeting lifted ad revenue on topic pages by 2.4%.",
+            "Built the ‘Topics for You’ page, a personalized feed based on each reader’s preferences. Sharper content targeting lifted ad revenue on topic pages by 2.4%.",
             "Extended MSN’s .NET APIs to support new content features, allowing editorial improvements to reach readers faster.",
             "Built React and .NET news carousels that present dynamic categories across MSN News."
         ],
